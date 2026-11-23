@@ -1,0 +1,21 @@
+{
+  "name": "classificador-heroi",
+  "version": "1.0.0",
+  "description": "Desafio Classificador de Nível de Herói - DIO Formação Lógica de Programação",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "dio",
+    "javascript",
+    "nodejs",
+    "logica-programacao"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
